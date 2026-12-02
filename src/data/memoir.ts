@@ -115,7 +115,7 @@ export interface MemoirContent {
  */
 export const memoirData: MemoirContent = {
   meta: {
-    title: "Just Like Any Other Week",
+    title: "From the Start",
     subtitle: "A Senior Trip Memoir",
     locationAndDate: "Summer 2026",
     themeTitle: "The Illusion of Permanence",
@@ -496,6 +496,6 @@ export const memoirData: MemoirContent = {
     title: "The Illusion of Permanence",
     subtitle: "Looking Back",
     paragraphs: [],
-    finalSignoff: "Just Like Any Other Week",
+    finalSignoff: "From the Start",
   },
 };

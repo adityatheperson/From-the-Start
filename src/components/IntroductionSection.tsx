@@ -33,7 +33,7 @@ export function IntroductionSection({
         {/* Section Title */}
         <div className="max-w-3xl mx-auto">
           <h1 className="mb-8 font-serif text-4xl sm:text-6xl leading-[1.02] tracking-[-0.025em] text-[var(--fg-primary)]">
-            Just Like Any Other Week
+            From the Start
           </h1>
 
           {/* Isolated soundtrack component */}

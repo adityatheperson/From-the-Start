@@ -10,7 +10,7 @@ import "@fontsource/jetbrains-mono/500.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Just Like Any Other Week — A Senior Trip Memoir",
+  title: "From the Start — A Senior Trip Memoir",
   description:
     "A coming-of-age digital photo memoir exploring the illusion of permanence before college.",
 };

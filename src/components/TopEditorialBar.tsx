@@ -25,7 +25,7 @@ export function TopEditorialBar({
           }}
           className="font-serif text-2xl sm:text-3xl tracking-tight text-[var(--fg-primary)] hover:text-[var(--accent)] transition-colors"
         >
-          Just Like Any Other Week
+          From the Start
         </a>
 
         <div className="flex items-center gap-3">
