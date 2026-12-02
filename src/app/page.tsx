@@ -6,10 +6,9 @@ import { memoirData, type PhotoAsset } from "@/data/memoir";
 import { TopEditorialBar } from "@/components/TopEditorialBar";
 import { HeroSection } from "@/components/HeroSection";
 import { IntroductionSection } from "@/components/IntroductionSection";
-import { QuestionsSection } from "@/components/QuestionsSection";
 import { LightboxModal } from "@/components/LightboxModal";
 
-type PageView = "landing" | "reading" | "questions";
+type PageView = "landing" | "reading";
 
 export default function MemoirPage() {
   const [view, setView] = useState<PageView>("landing");
@@ -20,13 +19,8 @@ export default function MemoirPage() {
     <div className="min-h-screen bg-[var(--bg-primary)] text-[var(--fg-primary)]">
       <TopEditorialBar
         showBackButton={view !== "landing"}
-        isQuestionsView={view === "questions"}
         onReturnHome={() => {
           setView("landing");
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        }}
-        onOpenQuestions={() => {
-          setView("questions");
           window.scrollTo({ top: 0, behavior: "smooth" });
         }}
       />
@@ -64,18 +58,6 @@ export default function MemoirPage() {
                 introduction={memoirData.introduction}
                 onExpandPhoto={setExpandedPhoto}
               />
-            </motion.div>
-          )}
-
-          {view === "questions" && (
-            <motion.div
-              key="questions"
-              initial={prefersReducedMotion ? { opacity: 1 } : { opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: -12 }}
-              transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-            >
-              <QuestionsSection />
             </motion.div>
           )}
         </AnimatePresence>
