@@ -4,8 +4,8 @@ const isProd = process.env.NODE_ENV === "production";
 
 const nextConfig: NextConfig = {
   output: "export",
-  basePath: isProd ? "/just-like-any-other-week" : "",
-  assetPrefix: isProd ? "/just-like-any-other-week/" : "",
+  basePath: isProd ? "/From-the-Start" : "",
+  assetPrefix: isProd ? "/From-the-Start/" : "",
   images: {
     unoptimized: true,
   },

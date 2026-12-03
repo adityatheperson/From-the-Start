@@ -24,11 +24,11 @@ const aspectClasses: Record<PhotoAsset["aspect"], string> = {
 export function resolveAssetUrl(src: string): string {
   if (
     typeof window !== "undefined" &&
-    window.location.pathname.startsWith("/just-like-any-other-week") &&
+    window.location.pathname.startsWith("/From-the-Start") &&
     src.startsWith("/") &&
-    !src.startsWith("/just-like-any-other-week")
+    !src.startsWith("/From-the-Start")
   ) {
-    return `/just-like-any-other-week${src}`;
+    return `/From-the-Start${src}`;
   }
   return src;
 }

@@ -158,8 +158,8 @@ export function SoundtrackBar({
 
   const audioSrc =
     typeof window !== "undefined" &&
-    window.location.pathname.startsWith("/just-like-any-other-week")
-      ? "/just-like-any-other-week/audio/from-the-start.mp3"
+    window.location.pathname.startsWith("/From-the-Start")
+      ? "/From-the-Start/audio/from-the-start.mp3"
       : "/audio/from-the-start.mp3";
 
   const cancelFade = useCallback(() => {
